@@ -1,0 +1,64 @@
+[
+  {
+    "output": "# One-Day Meal Plan for Marathon Race Preparation\n\nHere is a one-day meal plan for an athlete preparing for a marathon with carbohydrate loading and optimal endurance fuel timing:\n\n* **Calorie Target:** Approximately 3,200 calories\n* **Macronutrient Breakdown:** Protein (130g), Fat (80g), Carbs (480g)\n\n## Meal Plan:\n\n* **Breakfast (7:00 AM):** Oatmeal (100g dry weight) with honey (30g), banana (120g), and whole milk (240g). 1 slice whole wheat toast (40g) with almond butter (20g).\n    * Protein: 18g, Fat: 12g, Carbs: 95g\n\n* **Mid-Morning Snack (10:00 AM):** Energy bar (65g) and apple (180g) with peanut butter (25g).\n    * Protein: 12g, Fat: 14g, Carbs: 65g\n\n* **Lunch (1:00 PM):** Whole wheat pasta (90g dry weight) with lean ground turkey (140g), marinara sauce (150g), and olive oil (15ml). Side salad with mixed greens (100g) and balsamic vinaigrette (20ml).\n    * Protein: 42g, Fat: 18g, Carbs: 85g\n\n* **Pre-Workout Snack (3:30 PM):** White rice cakes (50g) with jam (40g) and banana (100g).\n    * Protein: 4g, Fat: 2g, Carbs: 65g\n\n* **Dinner (7:00 PM):** Grilled chicken breast (160g) with sweet potato (250g roasted) and steamed asparagus (150g) with olive oil (10ml).\n    * Protein: 48g, Fat: 18g, Carbs: 85g\n\n* **Evening Snack (9:00 PM):** Low-fat Greek yogurt (200g) with granola (40g) and blueberries (80g).\n    * Protein: 20g, Fat: 8g, Carbs: 55g\n\n* **Bedtime Snack (10:30 PM):** Small bowl of white rice (60g cooked) with honey (20g).\n    * Protein: 2g, Fat: 0g, Carbs: 35g\n\nThis meal plan emphasizes high carbohydrate intake for glycogen loading, adequate protein for muscle recovery, and strategic timing of easily digestible carbs around training sessions to optimize endurance performance and marathon preparation.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "72 kg",
+        "goal": "Marathon race preparation with carbohydrate loading and optimal endurance fuel timing",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals plus pre/during/post-run fueling strategy",
+        "Emphasizes high carbohydrate intake (approximately 8-10g per kg body weight) appropriate for marathon training",
+        "Includes specific timing recommendations for fuel consumption relative to running activity",
+        "Maintains compact, concise format suitable for quick reference"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a specific sport discipline and performance goal - create a 1-day meal plan for a marathon runner focusing on carbohydrate loading and endurance fuel timing"
+    },
+    "score": 7,
+    "reasoning": "The solution meets all three mandatory requirements with clear daily totals, macronutrient breakdowns, and detailed meals with portions and timing. However, it falls short on secondary criteria: the carbohydrate intake is 6.7g/kg rather than the recommended 8-10g/kg for marathon preparation, and the pre/during/post-run fueling strategy is incomplete\u2014specifically lacking explicit during-run fueling guidance and clear post-run recovery meal designation. The format is compact and suitable for quick reference. These secondary deficiencies prevent a higher score despite meeting mandatory requirements."
+  },
+  {
+    "output": "# One-Day Meal Plan for Vegetarian Athlete\n\nHere is a one-day meal plan for an athlete aiming to build muscle while maintaining a lean physique:\n\n* **Calorie Target:** Approximately 2,800 calories\n* **Macronutrient Breakdown:** Protein (165g), Fat (85g), Carbs (340g)\n\n## Meal Plan:\n\n* **Breakfast (7:00 AM):** Gluten-free oatmeal (80g dry weight) with blueberries (120g), hemp seeds (15g), and almond milk (240g).\n    * Protein: 18g, Fat: 12g, Carbs: 65g\n\n* **Mid-Morning Snack (10:00 AM):** Greek yogurt (200g, non-fat) with sunflower seed butter (25g) and banana (100g).\n    * Protein: 22g, Fat: 9g, Carbs: 35g\n\n* **Lunch (1:00 PM):** Lentil and vegetable stir-fry with lentils (150g cooked), broccoli (150g), bell peppers (100g), mushrooms (80g), and olive oil (12g). Served with jasmine rice (120g cooked).\n    * Protein: 28g, Fat: 15g, Carbs: 75g\n\n* **Afternoon Snack (4:00 PM):** Gluten-free rice cakes (50g) with hummus (45g) and sliced cucumber (50g) and tomato (50g).\n    * Protein: 14g, Fat: 10g, Carbs: 32g\n\n* **Dinner (7:00 PM):** Baked tofu (180g) with roasted sweet potato (200g), steamed asparagus (150g), and sesame oil drizzle (8g). Quinoa (90g cooked).\n    * Protein: 52g, Fat: 20g, Carbs: 95g\n\n* **Evening Snack (9:00 PM):** Sunflower seeds (30g) with dried apricots (40g).\n    * Protein: 11g, Fat: 19g, Carbs: 38g\n\nThis meal plan emphasizes plant-based protein sources, is entirely gluten-free and peanut-free, and supports muscle growth through high protein intake and strategic carbohydrate timing around workouts.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "82",
+        "goal": "muscle gain with lean physique",
+        "restrictions": "vegetarian, peanut allergy, gluten sensitivity"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals and includes protein-rich vegetarian sources",
+        "No peanuts, gluten-containing grains, or animal products included",
+        "Caloric and macronutrient content appropriate for a bodybuilder's muscle-building goals"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with dietary restrictions and allergies - generate a 1-day meal plan for a vegetarian bodybuilder with a peanut allergy and gluten sensitivity"
+    },
+    "score": 8,
+    "reasoning": "The solution successfully meets all three mandatory requirements with clear daily totals, macronutrient breakdowns, and detailed meal specifications with portions and timing. All dietary restrictions are properly honored. The primary weakness is a mathematical inconsistency between stated and calculated protein totals (165g stated vs. 145g calculated), though the actual meal plan is sound. The caloric and macronutrient targets are appropriate for muscle-building goals in a vegetarian athlete. The solution is compact and concise as requested, with no extraneous information."
+  },
+  {
+    "output": "# One-Day Meal Plan for Weight Cut with Muscle Preservation\n\n**Athlete Profile:** 188 cm, 108 kg | Weight cut target: 2.5 kg | Training: 6 AM & 5 PM sessions\n\n---\n\n## **Calorie & Macronutrient Targets**\n\n* **Daily Calorie Target:** Approximately 2,200 calories (moderate deficit for 1-day cut while preserving muscle)\n* **Macronutrient Breakdown:** Protein (195g), Fat (65g), Carbs (220g)\n* **Hydration:** 3.5-4L water throughout day + electrolytes\n\n---\n\n## **Meal Plan**\n\n* **Pre-Training Snack (5:30 AM):** Rice cakes (40g) with honey (20g) and banana (100g).\n  * Protein: 3g, Fat: 1g, Carbs: 48g\n\n* **Breakfast (7:30 AM - Post-Morning Training):** Grilled chicken breast (180g) with white rice (120g cooked) and steamed carrots (80g).\n  * Protein: 52g, Fat: 4g, Carbs: 45g\n\n* **Mid-Morning Snack (10:30 AM):** Grilled turkey breast (120g) with baked potato (150g) and sea salt (minimal).\n  * Protein: 38g, Fat: 3g, Carbs: 32g\n\n* **Lunch (1:00 PM):** Lean ground beef (160g, 95% lean) with white basmati rice (100g cooked), steamed green beans (150g), and lemon juice (15g).\n  * Protein: 45g, Fat: 10g, Carbs: 38g\n\n* **Pre-Evening Training Snack (4:30 PM):** Apple (180g) with almond butter (20g) and water (500ml).\n  * Protein: 6g, Fat: 18g, Carbs: 28g\n\n* **Dinner (6:30 PM - Post-Evening Training):** Grilled salmon fillet (160g) with sweet potato (140g cooked) and steamed broccoli (200g).\n  * Protein: 38g, Fat: 20g, Carbs: 28g\n\n* **Evening Recovery (8:30 PM):** White rice cakes (35g) with honey (15g).\n  * Protein: 2g, Fat: 1g, Carbs: 25g\n\n---\n\n## **Key Nutritional Notes**\n\n\u2713 **High protein intake** (195g) maintains muscle mass during caloric deficit  \n\u2713 **Simple carbs timed** around training sessions for performance and recovery  \n\u2713 **Minimal sodium** \u2014 uses fresh whole foods, lemon/herbs for flavor  \n\u2713 **No dairy/processed foods** \u2014 all items are whole, unprocessed sources  \n\u2713 **Budget-friendly** \u2014 focuses on affordable proteins (chicken, turkey, lean beef) and staple carbs  \n\u2713 **Hydration priority** \u2014 essential for weight cut safety and performance\n\n**Important:** Monitor energy levels during training. If fatigue occurs, increase carb portions slightly. Stay well-hydrated and consider electrolyte supplementation.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "188 cm",
+        "weight": "108 kg",
+        "goal": "1-day meal plan for weight cut with 2.5kg reduction target while maintaining muscle and strength, with meals timed around 2 training sessions (morning 6am, evening 5pm)",
+        "restrictions": "no dairy, no processed foods, minimal sodium"
+      },
+      "solution_criteria": [
+        "Meal plan includes exactly 4-5 meals with specific times aligned to training sessions",
+        "Macronutrient ratios specified (protein, carbs, fats percentages) appropriate for weight-cut phase",
+        "Total daily calories calculated and appropriate for 2.5kg reduction goal",
+        "All meals comply with dairy-free and minimal sodium restrictions"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with extreme caloric demands - design a 1-day meal plan for a heavyweight boxer during weight-cut season with specific macronutrient ratios and meal timing constraints"
+    },
+    "score": 7,
+    "reasoning": "The solution meets all three mandatory requirements comprehensively: daily caloric total is clearly stated (2,200 cal), macronutrient breakdown is provided in grams with appropriate ratios for a weight-cut phase, and meals include exact foods, portions, and timings aligned to training sessions. All dietary restrictions are properly observed. However, the solution provides 7 meals/snacks instead of the specified 4-5 meals, which is a secondary criterion violation. The macronutrient percentages are not explicitly stated as percentages (only grams), though the ratios are nutritionally sound. The solution is well-structured, practical, and demonstrates strong nutritional knowledge, but the meal count deviation prevents a perfect score."
+  }
+]

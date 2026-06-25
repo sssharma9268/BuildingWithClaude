@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a regular expression to validate an AWS S3 bucket name. The bucket name must be between 3-63 characters, contain only lowercase letters, numbers, hyphens, and periods, and cannot start or end with a hyphen or period."
+  },
+  {
+    "task": "Write a Python function that takes an AWS CloudWatch log group name and returns the estimated monthly cost in USD based on ingestion rate (assuming $0.50 per GB ingested)."
+  },
+  {
+    "task": "Create a JSON object that represents an AWS IAM policy allowing an EC2 instance to read objects from a specific S3 bucket named 'my-app-data' and write CloudWatch metrics to the 'ApplicationMetrics' namespace."
+  }
+]

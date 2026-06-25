@@ -1,0 +1,49 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "72 kg",
+      "goal": "Marathon race preparation with carbohydrate loading and optimal endurance fuel timing",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus pre/during/post-run fueling strategy",
+      "Emphasizes high carbohydrate intake (approximately 8-10g per kg body weight) appropriate for marathon training",
+      "Includes specific timing recommendations for fuel consumption relative to running activity",
+      "Maintains compact, concise format suitable for quick reference"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a specific sport discipline and performance goal - create a 1-day meal plan for a marathon runner focusing on carbohydrate loading and endurance fuel timing"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "82",
+      "goal": "muscle gain with lean physique",
+      "restrictions": "vegetarian, peanut allergy, gluten sensitivity"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and includes protein-rich vegetarian sources",
+      "No peanuts, gluten-containing grains, or animal products included",
+      "Caloric and macronutrient content appropriate for a bodybuilder's muscle-building goals"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with dietary restrictions and allergies - generate a 1-day meal plan for a vegetarian bodybuilder with a peanut allergy and gluten sensitivity"
+  },
+  {
+    "prompt_inputs": {
+      "height": "188 cm",
+      "weight": "108 kg",
+      "goal": "1-day meal plan for weight cut with 2.5kg reduction target while maintaining muscle and strength, with meals timed around 2 training sessions (morning 6am, evening 5pm)",
+      "restrictions": "no dairy, no processed foods, minimal sodium"
+    },
+    "solution_criteria": [
+      "Meal plan includes exactly 4-5 meals with specific times aligned to training sessions",
+      "Macronutrient ratios specified (protein, carbs, fats percentages) appropriate for weight-cut phase",
+      "Total daily calories calculated and appropriate for 2.5kg reduction goal",
+      "All meals comply with dairy-free and minimal sodium restrictions"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with extreme caloric demands - design a 1-day meal plan for a heavyweight boxer during weight-cut season with specific macronutrient ratios and meal timing constraints"
+  }
+]

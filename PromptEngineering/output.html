@@ -1,0 +1,278 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">3</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">7.3 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">100.0%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Testing with a specific sport discipline and performance goal - create a 1-day meal plan for a marathon runner focusing on carbohydrate loading and endurance fuel timing</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180 cm<br><strong>weight:</strong> 72 kg<br><strong>goal:</strong> Marathon race preparation with carbohydrate loading and optimal endurance fuel timing<br><strong>restrictions:</strong> None</td>
+                <td class="criteria">• Meal plan covers all three meals plus pre/during/post-run fueling strategy<br>• Emphasizes high carbohydrate intake (approximately 8-10g per kg body weight) appropriate for marathon training<br>• Includes specific timing recommendations for fuel consumption relative to running activity<br>• Maintains compact, concise format suitable for quick reference</td>
+                <td class="output"><pre># One-Day Meal Plan for Marathon Race Preparation
+
+Here is a one-day meal plan for an athlete preparing for a marathon with carbohydrate loading and optimal endurance fuel timing:
+
+* **Calorie Target:** Approximately 3,200 calories
+* **Macronutrient Breakdown:** Protein (130g), Fat (80g), Carbs (480g)
+
+## Meal Plan:
+
+* **Breakfast (7:00 AM):** Oatmeal (100g dry weight) with honey (30g), banana (120g), and whole milk (240g). 1 slice whole wheat toast (40g) with almond butter (20g).
+    * Protein: 18g, Fat: 12g, Carbs: 95g
+
+* **Mid-Morning Snack (10:00 AM):** Energy bar (65g) and apple (180g) with peanut butter (25g).
+    * Protein: 12g, Fat: 14g, Carbs: 65g
+
+* **Lunch (1:00 PM):** Whole wheat pasta (90g dry weight) with lean ground turkey (140g), marinara sauce (150g), and olive oil (15ml). Side salad with mixed greens (100g) and balsamic vinaigrette (20ml).
+    * Protein: 42g, Fat: 18g, Carbs: 85g
+
+* **Pre-Workout Snack (3:30 PM):** White rice cakes (50g) with jam (40g) and banana (100g).
+    * Protein: 4g, Fat: 2g, Carbs: 65g
+
+* **Dinner (7:00 PM):** Grilled chicken breast (160g) with sweet potato (250g roasted) and steamed asparagus (150g) with olive oil (10ml).
+    * Protein: 48g, Fat: 18g, Carbs: 85g
+
+* **Evening Snack (9:00 PM):** Low-fat Greek yogurt (200g) with granola (40g) and blueberries (80g).
+    * Protein: 20g, Fat: 8g, Carbs: 55g
+
+* **Bedtime Snack (10:30 PM):** Small bowl of white rice (60g cooked) with honey (20g).
+    * Protein: 2g, Fat: 0g, Carbs: 35g
+
+This meal plan emphasizes high carbohydrate intake for glycogen loading, adequate protein for muscle recovery, and strategic timing of easily digestible carbs around training sessions to optimize endurance performance and marathon preparation.</pre></td>
+                <td class="score-col"><span class="score score-medium">7</span></td>
+                <td class="reasoning">The solution meets all three mandatory requirements with clear daily totals, macronutrient breakdowns, and detailed meals with portions and timing. However, it falls short on secondary criteria: the carbohydrate intake is 6.7g/kg rather than the recommended 8-10g/kg for marathon preparation, and the pre/during/post-run fueling strategy is incomplete—specifically lacking explicit during-run fueling guidance and clear post-run recovery meal designation. The format is compact and suitable for quick reference. These secondary deficiencies prevent a higher score despite meeting mandatory requirements.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with dietary restrictions and allergies - generate a 1-day meal plan for a vegetarian bodybuilder with a peanut allergy and gluten sensitivity</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178<br><strong>weight:</strong> 82<br><strong>goal:</strong> muscle gain with lean physique<br><strong>restrictions:</strong> vegetarian, peanut allergy, gluten sensitivity</td>
+                <td class="criteria">• Meal plan covers all three meals and includes protein-rich vegetarian sources<br>• No peanuts, gluten-containing grains, or animal products included<br>• Caloric and macronutrient content appropriate for a bodybuilder's muscle-building goals</td>
+                <td class="output"><pre># One-Day Meal Plan for Vegetarian Athlete
+
+Here is a one-day meal plan for an athlete aiming to build muscle while maintaining a lean physique:
+
+* **Calorie Target:** Approximately 2,800 calories
+* **Macronutrient Breakdown:** Protein (165g), Fat (85g), Carbs (340g)
+
+## Meal Plan:
+
+* **Breakfast (7:00 AM):** Gluten-free oatmeal (80g dry weight) with blueberries (120g), hemp seeds (15g), and almond milk (240g).
+    * Protein: 18g, Fat: 12g, Carbs: 65g
+
+* **Mid-Morning Snack (10:00 AM):** Greek yogurt (200g, non-fat) with sunflower seed butter (25g) and banana (100g).
+    * Protein: 22g, Fat: 9g, Carbs: 35g
+
+* **Lunch (1:00 PM):** Lentil and vegetable stir-fry with lentils (150g cooked), broccoli (150g), bell peppers (100g), mushrooms (80g), and olive oil (12g). Served with jasmine rice (120g cooked).
+    * Protein: 28g, Fat: 15g, Carbs: 75g
+
+* **Afternoon Snack (4:00 PM):** Gluten-free rice cakes (50g) with hummus (45g) and sliced cucumber (50g) and tomato (50g).
+    * Protein: 14g, Fat: 10g, Carbs: 32g
+
+* **Dinner (7:00 PM):** Baked tofu (180g) with roasted sweet potato (200g), steamed asparagus (150g), and sesame oil drizzle (8g). Quinoa (90g cooked).
+    * Protein: 52g, Fat: 20g, Carbs: 95g
+
+* **Evening Snack (9:00 PM):** Sunflower seeds (30g) with dried apricots (40g).
+    * Protein: 11g, Fat: 19g, Carbs: 38g
+
+This meal plan emphasizes plant-based protein sources, is entirely gluten-free and peanut-free, and supports muscle growth through high protein intake and strategic carbohydrate timing around workouts.</pre></td>
+                <td class="score-col"><span class="score score-high">8</span></td>
+                <td class="reasoning">The solution successfully meets all three mandatory requirements with clear daily totals, macronutrient breakdowns, and detailed meal specifications with portions and timing. All dietary restrictions are properly honored. The primary weakness is a mathematical inconsistency between stated and calculated protein totals (165g stated vs. 145g calculated), though the actual meal plan is sound. The caloric and macronutrient targets are appropriate for muscle-building goals in a vegetarian athlete. The solution is compact and concise as requested, with no extraneous information.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with extreme caloric demands - design a 1-day meal plan for a heavyweight boxer during weight-cut season with specific macronutrient ratios and meal timing constraints</td>
+                <td class="prompt-inputs"><strong>height:</strong> 188 cm<br><strong>weight:</strong> 108 kg<br><strong>goal:</strong> 1-day meal plan for weight cut with 2.5kg reduction target while maintaining muscle and strength, with meals timed around 2 training sessions (morning 6am, evening 5pm)<br><strong>restrictions:</strong> no dairy, no processed foods, minimal sodium</td>
+                <td class="criteria">• Meal plan includes exactly 4-5 meals with specific times aligned to training sessions<br>• Macronutrient ratios specified (protein, carbs, fats percentages) appropriate for weight-cut phase<br>• Total daily calories calculated and appropriate for 2.5kg reduction goal<br>• All meals comply with dairy-free and minimal sodium restrictions</td>
+                <td class="output"><pre># One-Day Meal Plan for Weight Cut with Muscle Preservation
+
+**Athlete Profile:** 188 cm, 108 kg | Weight cut target: 2.5 kg | Training: 6 AM & 5 PM sessions
+
+---
+
+## **Calorie & Macronutrient Targets**
+
+* **Daily Calorie Target:** Approximately 2,200 calories (moderate deficit for 1-day cut while preserving muscle)
+* **Macronutrient Breakdown:** Protein (195g), Fat (65g), Carbs (220g)
+* **Hydration:** 3.5-4L water throughout day + electrolytes
+
+---
+
+## **Meal Plan**
+
+* **Pre-Training Snack (5:30 AM):** Rice cakes (40g) with honey (20g) and banana (100g).
+  * Protein: 3g, Fat: 1g, Carbs: 48g
+
+* **Breakfast (7:30 AM - Post-Morning Training):** Grilled chicken breast (180g) with white rice (120g cooked) and steamed carrots (80g).
+  * Protein: 52g, Fat: 4g, Carbs: 45g
+
+* **Mid-Morning Snack (10:30 AM):** Grilled turkey breast (120g) with baked potato (150g) and sea salt (minimal).
+  * Protein: 38g, Fat: 3g, Carbs: 32g
+
+* **Lunch (1:00 PM):** Lean ground beef (160g, 95% lean) with white basmati rice (100g cooked), steamed green beans (150g), and lemon juice (15g).
+  * Protein: 45g, Fat: 10g, Carbs: 38g
+
+* **Pre-Evening Training Snack (4:30 PM):** Apple (180g) with almond butter (20g) and water (500ml).
+  * Protein: 6g, Fat: 18g, Carbs: 28g
+
+* **Dinner (6:30 PM - Post-Evening Training):** Grilled salmon fillet (160g) with sweet potato (140g cooked) and steamed broccoli (200g).
+  * Protein: 38g, Fat: 20g, Carbs: 28g
+
+* **Evening Recovery (8:30 PM):** White rice cakes (35g) with honey (15g).
+  * Protein: 2g, Fat: 1g, Carbs: 25g
+
+---
+
+## **Key Nutritional Notes**
+
+✓ **High protein intake** (195g) maintains muscle mass during caloric deficit  
+✓ **Simple carbs timed** around training sessions for performance and recovery  
+✓ **Minimal sodium** — uses fresh whole foods, lemon/herbs for flavor  
+✓ **No dairy/processed foods** — all items are whole, unprocessed sources  
+✓ **Budget-friendly** — focuses on affordable proteins (chicken, turkey, lean beef) and staple carbs  
+✓ **Hydration priority** — essential for weight cut safety and performance
+
+**Important:** Monitor energy levels during training. If fatigue occurs, increase carb portions slightly. Stay well-hydrated and consider electrolyte supplementation.</pre></td>
+                <td class="score-col"><span class="score score-medium">7</span></td>
+                <td class="reasoning">The solution meets all three mandatory requirements comprehensively: daily caloric total is clearly stated (2,200 cal), macronutrient breakdown is provided in grams with appropriate ratios for a weight-cut phase, and meals include exact foods, portions, and timings aligned to training sessions. All dietary restrictions are properly observed. However, the solution provides 7 meals/snacks instead of the specified 4-5 meals, which is a secondary criterion violation. The macronutrient percentages are not explicitly stated as percentages (only grams), though the ratios are nutritionally sound. The solution is well-structured, practical, and demonstrates strong nutritional knowledge, but the meal count deviation prevents a perfect score.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    
